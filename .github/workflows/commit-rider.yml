@@ -18,7 +18,7 @@ jobs:
       - uses: Sumit6258/Commit-Rider@main
         with:
           username: ${{ github.repository_owner }}
-          activity-mode: commits
+          activity-mode: contributions
 
           # Visual appearance
           theme: midnight
