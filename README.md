@@ -114,5 +114,11 @@ while (!succeed) { tryAgain(); }
 
 ![Commit Rider](https://raw.githubusercontent.com/Sumit6258/Sumit6258/output/commit-rider.gif)
 
+
+<br/><br/>
+
+
+[![@sumit6258's contributions as Christmas lights](https://commitlights.e5d.workers.dev/api/lights/sumit6258.svg)](https://commitlights.e5d.workers.dev/?u=sumit6258&utm_source=readme&utm_medium=embed&utm_campaign=s1)
+
 <!-- =================== Footer Wave =================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:06b6d4,50:a855f7,100:6e40c9&section=footer" width="100%" alt="footer wave" />
