@@ -1,9 +1,10 @@
+
 name: Generate Commit Rider
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7 */6 * * *"     # every 6 hours, in UTC (use "7 * * * *" for hourly)
+    - cron: "7 */6 * * *"
 
 permissions:
   contents: write
@@ -13,8 +14,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: Sumit6258/Commit-Rider@v1.1.0     # 1) the new version
+
+      - uses: Sumit6258/Commit-Rider@main
         with:
           username: ${{ github.repository_owner }}
-          activity-mode: commits                # 2) your real commits only
-          publish-branch: output                # keep what you had, so the README link still works
+          activity-mode: commits
+          output: dist/commit-rider.gif
+          theme: forest
+          bike: bmx
+          width: 1200
+          height: 360
+          fps: 18
+          duration: 8
+          publish-branch: output
