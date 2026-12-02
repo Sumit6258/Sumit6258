@@ -20,10 +20,19 @@ jobs:
           username: ${{ github.repository_owner }}
           activity-mode: commits
           output: dist/commit-rider.gif
-          theme: forest
+
+          theme: midnight
           bike: bmx
+
           width: 1200
           height: 360
           fps: 18
           duration: 8
+
+          show-stats: true
+          ride-mode: normal
+          terrain-mode: natural
+          particles: true
+
+          quality: high
           publish-branch: output
