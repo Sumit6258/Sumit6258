@@ -19,20 +19,28 @@ jobs:
         with:
           username: ${{ github.repository_owner }}
           activity-mode: commits
-          output: dist/commit-rider.gif
 
+          # Visual appearance
           theme: midnight
           bike: bmx
 
+          # Output dimensions
+          output: dist/commit-rider.gif
           width: 1200
           height: 360
           fps: 18
           duration: 8
 
-          show-stats: true
+          # Animation settings
           ride-mode: normal
           terrain-mode: natural
           particles: true
+          smoothing: "0.5"
+          scaling: log
 
+          # Statistics overlay
+          show-stats: true
+
+          # Quality and publishing
           quality: high
           publish-branch: output
